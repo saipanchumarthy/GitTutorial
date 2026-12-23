@@ -1,0 +1,19 @@
+#.env: ignores the .env file
+#node_modules/: ignores the whole node_modules folder
+#*.log: the asterisk matches any name, so every file ending in .log
+#!important.log: the exclamation mark creates an exception: this file is kept
+#: a comment line, ignored by Git
+
+
+# Playwright
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
