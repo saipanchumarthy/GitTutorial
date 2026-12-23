@@ -1,0 +1,16 @@
+<testsuites id="" name="" tests="6" failures="0" skipped="0" errors="0" time="22.725062">
+<testsuite name="UI\PlayWrightTest.spec.ts" timestamp="2026-12-21T16:11:54.463Z" hostname="chromium" tests="6" failures="0" skipped="0" time="20.414" errors="0">
+<testcase name="has title" classname="UI\PlayWrightTest.spec.ts" time="1.103">
+</testcase>
+<testcase name="get started link" classname="UI\PlayWrightTest.spec.ts" time="1.389">
+</testcase>
+<testcase name="get started link with text" classname="UI\PlayWrightTest.spec.ts" time="1.593">
+</testcase>
+<testcase name="get started link with locator" classname="UI\PlayWrightTest.spec.ts" time="1.408">
+</testcase>
+<testcase name="get started link with locator and text" classname="UI\PlayWrightTest.spec.ts" time="1.555">
+</testcase>
+<testcase name="Google Navigation" classname="UI\PlayWrightTest.spec.ts" time="13.366">
+</testcase>
+</testsuite>
+</testsuites>
